@@ -1,0 +1,91 @@
+/* ============================================================
+   ハグモス デザイントークン
+   業務システム向け: 情報密度高め / 14px基準 / ライト固定
+   ============================================================ */
+:root {
+  /* --- 面 --- */
+  --bg: #eef1f4;
+  --surface: #ffffff;
+  --surface-2: #f7f9fa;
+  --surface-3: #eff3f5;
+  --overlay: rgba(14, 26, 34, 0.42);
+
+  /* --- 線 --- */
+  --border: #dde3e8;
+  --border-strong: #c3ced6;
+  --divider: #e9edf0;
+
+  /* --- 文字 --- */
+  --text: #16232d;
+  --text-sub: #4b5c69;
+  --text-muted: #7c8d99;
+  --text-invert: #ffffff;
+
+  /* --- ブランド(深い青緑) --- */
+  --brand: #1f6f6b;
+  --brand-hover: #1a5c59;
+  --brand-active: #144745;
+  --brand-soft: #e4f1ef;
+  --brand-soft-2: #cfe6e3;
+  --brand-line: #a9d3ce;
+
+  /* --- ナビゲーション(濃紺スレート) --- */
+  --nav-bg: #17242e;
+  --nav-bg-2: #101b23;
+  --nav-text: #9db0bd;
+  --nav-text-strong: #ffffff;
+  --nav-hover: rgba(255, 255, 255, 0.07);
+  --nav-active-bg: rgba(79, 197, 186, 0.16);
+  --nav-accent: #4fc5ba;
+
+  /* --- 意味色 --- */
+  --ok: #1f7a4d;
+  --ok-soft: #e2f3ea;
+  --ok-line: #b7dfc9;
+  --warn: #a86112;
+  --warn-soft: #fbeedb;
+  --warn-line: #f0d3a8;
+  --danger: #b3352f;
+  --danger-soft: #fbe8e7;
+  --danger-line: #f0c2bf;
+  --info: #21578f;
+  --info-soft: #e5eef8;
+  --info-line: #bcd4ec;
+  --neutral-soft: #eceff2;
+
+  /* --- 区分色(送迎/活動などのラベル) --- */
+  --c-go: #2f6fb0;      /* 迎え */
+  --c-back: #a1542a;    /* 送り */
+
+  /* --- 形状 --- */
+  --r-xs: 4px;
+  --r-sm: 6px;
+  --r-md: 9px;
+  --r-lg: 14px;
+  --r-pill: 999px;
+
+  /* --- 影 --- */
+  --sh-1: 0 1px 2px rgba(16, 33, 43, 0.06);
+  --sh-2: 0 2px 6px rgba(16, 33, 43, 0.08), 0 1px 2px rgba(16, 33, 43, 0.04);
+  --sh-3: 0 10px 30px rgba(16, 33, 43, 0.16);
+
+  /* --- 寸法 --- */
+  --rail-w: 232px;
+  --rail-w-collapsed: 62px;
+  --topbar-h: 54px;
+
+  /* --- 文字組 --- */
+  --sans: 'Segoe UI', system-ui, -apple-system, 'Hiragino Kaku Gothic ProN',
+    'Yu Gothic UI', 'Noto Sans JP', Meiryo, sans-serif;
+  --mono: 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Yu Gothic', monospace;
+
+  --fs-xs: 11px;
+  --fs-sm: 12px;
+  --fs-base: 13.5px;
+  --fs-md: 15px;
+  --fs-lg: 18px;
+  --fs-xl: 22px;
+  --fs-2xl: 28px;
+
+  color-scheme: light;
+}
