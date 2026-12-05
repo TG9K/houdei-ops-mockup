@@ -5,7 +5,7 @@
 
 export const TODAY = '2026-08-27'; // 木曜・夏季休業中（学校休業日）
 export const COMPANY = 'さくらケア株式会社';
-export const APP_NAME = 'ハグモス';
+export const APP_NAME = '放デイ業務支援システム';
 export const APP_SUB = '放課後等デイサービス 運営支援システム';
 
 /* ---------- 権限ロール ---------- */

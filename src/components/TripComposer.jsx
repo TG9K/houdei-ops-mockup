@@ -13,7 +13,7 @@ import { Badge, Note } from './ui.jsx';
 Blockly.setLocale(Ja);
 
 /* ---------- テーマ ---------- */
-const hagTheme = Blockly.Theme.defineTheme('hagumos', {
+const houdeiTheme = Blockly.Theme.defineTheme('houdei', {
   base: Blockly.Themes.Zelos,
   componentStyles: {
     workspaceBackgroundColour: '#f2f5f7',
@@ -85,7 +85,7 @@ export function TripComposer({
 
     const ws = Blockly.inject(hostRef.current, {
       toolbox,
-      theme: hagTheme,
+      theme: houdeiTheme,
       renderer: 'zelos',
       media: `${import.meta.env.BASE_URL}blockly-media/`,
       readOnly,

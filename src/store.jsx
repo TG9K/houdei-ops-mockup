@@ -18,7 +18,7 @@ export const useApp = () => useContext(AppCtx);
 let toastSeq = 0;
 
 /** リロードしてもログイン状態が続くようにセッションだけ保存する */
-const SESSION_KEY = 'hagumos.session';
+const SESSION_KEY = 'houdei.session';
 
 function loadSession() {
   try {

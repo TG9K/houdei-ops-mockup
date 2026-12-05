@@ -51,7 +51,7 @@ export default function LoginPage() {
       <div className="login-brand">
         <div className="login-brand-inner">
           <div className="row gap-12">
-            <span className="login-logo">ハ</span>
+            <span className="login-logo">放</span>
             <div>
               <div className="login-title">{APP_NAME}</div>
               <div className="login-subtitle">{APP_SUB}</div>

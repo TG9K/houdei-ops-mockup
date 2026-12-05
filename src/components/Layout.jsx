@@ -66,7 +66,7 @@ export function Layout() {
     <div className={`shell${collapsed ? ' collapsed' : ''}`}>
       <aside className="rail">
         <div className="rail-brand">
-          <span className="rail-logo">ハ</span>
+          <span className="rail-logo">放</span>
           <span className="rail-brand-text">
             <span className="rail-brand-name">{APP_NAME}</span>
             <span className="rail-brand-sub">{APP_SUB}</span>
